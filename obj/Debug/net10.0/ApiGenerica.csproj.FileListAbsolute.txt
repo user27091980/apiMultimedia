@@ -90,11 +90,6 @@
 /Users/anders/AndroidStudioProjects/ApiGenerica/obj/Debug/net10.0/ApiGenerica.sourcelink.json
 /Users/anders/StudioProjects/ApiGenerica/bin/Debug/net10.0/appsettings.Development.json
 /Users/anders/StudioProjects/ApiGenerica/bin/Debug/net10.0/appsettings.json
-/Users/anders/StudioProjects/ApiGenerica/bin/Debug/net10.0/data/grupo/band0.json
-/Users/anders/StudioProjects/ApiGenerica/bin/Debug/net10.0/data/grupo/band1.json
-/Users/anders/StudioProjects/ApiGenerica/bin/Debug/net10.0/data/grupo/band2.json
-/Users/anders/StudioProjects/ApiGenerica/bin/Debug/net10.0/data/grupo/band3.json
-/Users/anders/StudioProjects/ApiGenerica/bin/Debug/net10.0/data/grupo/band4.json
 /Users/anders/StudioProjects/ApiGenerica/bin/Debug/net10.0/data/user/user0.json
 /Users/anders/StudioProjects/ApiGenerica/bin/Debug/net10.0/data/user/user1.json
 /Users/anders/StudioProjects/ApiGenerica/bin/Debug/net10.0/data/user/user2.json
@@ -142,3 +137,8 @@
 /Users/anders/StudioProjects/ApiGenerica/bin/Debug/net10.0/data/main/main2.json
 /Users/anders/StudioProjects/ApiGenerica/bin/Debug/net10.0/data/main/main3.json
 /Users/anders/StudioProjects/ApiGenerica/bin/Debug/net10.0/data/main/main4.json
+/Users/anders/StudioProjects/ApiGenerica/bin/Debug/net10.0/data/band/band0.json
+/Users/anders/StudioProjects/ApiGenerica/bin/Debug/net10.0/data/band/band1.json
+/Users/anders/StudioProjects/ApiGenerica/bin/Debug/net10.0/data/band/band2.json
+/Users/anders/StudioProjects/ApiGenerica/bin/Debug/net10.0/data/band/band3.json
+/Users/anders/StudioProjects/ApiGenerica/bin/Debug/net10.0/data/band/band4.json
