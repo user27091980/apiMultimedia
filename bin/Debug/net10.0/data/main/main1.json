@@ -1,5 +1,5 @@
 {
     "id": "1",
-    "name":"Aphex Twin",
-    "imageBand":"data/resources/aphx5.jpg"
+    "bandName": "Aphex Twin",
+    "imageBand": "data/resources/aphx5.jpg"
 }
