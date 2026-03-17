@@ -2,7 +2,7 @@
   "id": "3",
   "email": "dddd@gmail.com",
   "user": "user4",
-  "country": "Germany",
   "name": "Adolf",
-  "surname": "Gütemberg"
+  "lastName": "Gütemberg",
+  "country": "Germany"
 }
