@@ -1,37 +1,24 @@
 {
   "id": "3",
   "name": "Autechre",
-  "description": "Autechre es un dúo británico de música electrónica formado por Sean Booth y Rob Brown en 1987. Asociados al IDM y Warp Records, han evolucionado hacia un sonido cada vez más experimental y abstracto.",
-  "banner": "ApiGenerica/data/resources/ae0.jpg",
+  "description": "Autechre es un dúo británico de música electrónica formado por Sean Booth y Rob Brown en 1987. Asociados al IDM y Warp Records, han evolucionado hacia un sonido cada vez más experimental y abstracto.Aunque son asociados en gran medida con el IDM (intelligent dance music), Booth y Brown se han mostrado ambivalentes acerca de relacionar su sonido con géneros establecidos.[5]​ Su música ha exhibido un cambio gradual en estética a lo largo de su carrera, desde su trabajo anterior con claras raíces en el techno, house y electro, hasta álbumes que a menudo son considerados de naturaleza experimental, incluyendo complejos patrones de ritmo y melodías tenues. Autechre también ha grabado bajo varios seudónimos. Una de las primeras grabaciones del dúo fue un 12 bajo el alias Lego Feet, publicado en 1991 por Skam Records. Gran parte de los trabajos del proyecto Gescom, en su mayoría publicados por Skam Records, han sido atribuidos a Booth y Brown. Autechre ha sido ampliamente aclamado por prensa especializada; un crítico reciente indicó que el dúo crea algunas de las músicas más complicadas en las que usted podría esperar ahogarse y son reconocidos como pioneros de la música experimental",
+  "banner": "ae0",
   "albumImages": [
-    "data/resources/ae2.jpg",
-    "data/resources/ae3.jpg",
-    "data/resources/ae4.jpg",
-    "data/resources/ae5.jpg",
-    "data/resources/ae6.jpg"
+    "ae2",
+    "ae3",
+    "ae4",
+    "ae5",
+    "ae6"
   ],
-  "style": "experimental",
-  "recordLabel": "Warp Records",
-  "components": [
-    "Sean Booth",
-    "Robert Brown"
-  ],
-  "discography": [
-    "Chiastic Slide",
-    "Exai",
-    "Incunabula",
-    "NTS Sessions",
-    "AE_2022"
-  ],
-  
+  "style": "estilo: experimental",
+  "recordLabel": "discográfica: Warp Records",
+  "components": "componentes: Sean Booth, Robert Brown",
   "albumLinks": [
     "https://www.youtube.com/watch?v=kmf29LAjJGI&list=PLQNcb2RwdcZKodeo9nrQkeNn2LnCgCZMW",
     "https://www.youtube.com/playlist?list=OLAK5uy_mIkZBmozb7s6SmnlOVhJoGDiEMmK0h1dM",
     "https://www.youtube.com/playlist?list=OLAK5uy_nqFGUvQ82a8-29dCHQWoEhI9UeoA1tpDk",
     "https://www.youtube.com/watch?v=Wr6vARWre-Y&list=PL4wjgXyj5LGQWHfBI38Lizk13S8zm7Ibs",
     "https://www.youtube.com/playlist?list=OLAK5uy_nKTeSB_e8VUv_ZZl8Y36TqAp9GWBadhnU"
-   ],
-   "headerLink":"https://autechre.warp.net/"
-
-
+  ],
+  "headerLink": "https://autechre.warp.net/"
 }

@@ -1,29 +1,24 @@
 {
   "id": "4",
   "name": "Boards of Canada",
-  "description": "Boards of Canada es un dúo escocés formado por Marcus Eoin y Mike Sandison. Son referentes del IDM y el downtempo, con un sonido nostálgico y experimental. Su álbum Music Has the Right to Children (1998) es considerado un clásico del género.",
-  "banner": "ApiGenerica/data/resources/boc1.jpg",
+  "description": "Boards of Canada es un dúo escocés formado por Marcus Eoin y Mike Sandison. Son referentes del IDM y el downtempo, con un sonido nostálgico y experimental. Su álbum Music Has the Right to Children (1998) es considerado un clásico del género.Desde que el dúo empezó a ser popular a finales de la década de 1990, se ha creado en torno a él un aura de secretismo y mitología, alimentado sobre todo por las pocas apariciones públicas de los hermanos, los casi inexistentes conciertos y por la especulación de que bajo su música y portadas se esconden mensajes ocultos. Al no conceder apenas entrevistas y ser muy celosos de su privacidad, los datos que se conocen sobre los hermanos son escasos e intrigantes. Por ejemplo, el dato de que eran hermanos permaneció oculto hasta la publicación de The Campfire Headphase (2005), ya que, según ellos, no querían que les comparasen con los hermanos Hartnoll de Orbital. Boards of Canada empieza propiamente su andadura en 1987, al juntarse los hermanos Sandinson con amigos de sus alrededores, entre los que se encontraba Chris Horne que tendría posteriormente una carrera musical aparte bajo el nombre de Christ. El nombre lo tomarían del National Film Board of Canada, institución de carácter similar a National Geographic, de la que Marcus y Michael eran grandes admiradores, llegando incluso a samplear partes de sus documentales para usarlas en sus canciones. Con el paso del tiempo, el grupo se centraría en los Sandinson y fue virando desde lo gótico y oscuro hasta la experimentación y psicodelia que les caracterizan. A principios de la década de 1990, Boards of Canada era ya un dúo y grababa sus primeras maquetas y composiciones en su propio estudio, llamado Hexagon Sun. Las primeras grabaciones se distribuían en casetes entre sus amigos de Edimburgo, figurando como discográfica su propio sello, Music70. En 1995, se publica el primer lanzamiento oficial de Boards of Canada: el EP Twoism a través del ya mencionado sello Music70. El disco llegaría a manos de Sean Booth, miembro de Autechre y dueño de Skam Records, que inmediatamente les ficha para su sello donde se publica el siguiente EP, Hi Scores. El paso de Skam a Warp Records fue bastante sencillo, ya que Autechre también publicaba en esta última. De esta manera, el primer álbum propiamente dicho de los escoceses, Music Has the Right to Children, sería publicado desde la primera división de la música electrónica en 1998. El disco fue un éxito tanto entre la crítica como en el público, siendo considerado por muchos como uno de los mejores discos de IDM de la historia y convirtiéndose inmediatamente en un clásico de culto. ",
+  "banner": "boc1",
   "albumImages": [
-    "data/resources/boc2.jpeg",
-    "data/resources/boc3.jpeg",
-    "data/resources/boc4.jpg",
-    "data/resources/boc5.jpg",
-    "data/resources/boc6.jpg"
+    "boc2",
+    "boc3",
+    "boc4",
+    "boc5",
+    "boc6"
   ],
-  "style": "idm, downtempo",
-  "recordLabel": "Warp records, Skam Records",
-  "components": [
-    "Marcus Eoin",
-    "Mike Sandison"
-  ],
-  
-  
+  "style": "estilo: idm, downtempo",
+  "recordLabel": "discográfica: Warp records, Skam Records",
+  "components": "componentes: Marcus Eoin, Mike Sandison",
   "albumLinks": [
-                "https://www.youtube.com/watch?v=EuvMNQ7IjNY&list=RDEuvMNQ7IjNY&start_radio=1",
-                "https://www.youtube.com/playlist?list=OLAK5uy_lcbBHZNY1YP-yJMLufIAuk6s1NXF0N_bU",
-                "https://www.youtube.com/playlist?list=OLAK5uy_kBIHneSc23tMiNaX68rurYceNxzwtBH84",
-                "https://www.youtube.com/playlist?list=OLAK5uy_lbgL-BgNt1VLeoJN1QDMPfBWwFn5zsccA",
-                "https://www.youtube.com/playlist?list=OLAK5uy_nwT_ryJ0N8-TmfqftIrZkcLGGiE_JMT7s"
-   ],
-  "headerLink":"https://warp.net/artists/boards-of-canada"
+    "https://www.youtube.com/watch?v=EuvMNQ7IjNY&list=RDEuvMNQ7IjNY&start_radio=1",
+    "https://www.youtube.com/playlist?list=OLAK5uy_lcbBHZNY1YP-yJMLufIAuk6s1NXF0N_bU",
+    "https://www.youtube.com/playlist?list=OLAK5uy_kBIHneSc23tMiNaX68rurYceNxzwtBH84",
+    "https://www.youtube.com/playlist?list=OLAK5uy_lbgL-BgNt1VLeoJN1QDMPfBWwFn5zsccA",
+    "https://www.youtube.com/playlist?list=OLAK5uy_nwT_ryJ0N8-TmfqftIrZkcLGGiE_JMT7s"
+  ],
+  "headerLink": "https://warp.net/artists/boards-of-canada"
 }

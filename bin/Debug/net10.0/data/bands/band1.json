@@ -1,37 +1,26 @@
 {
   "id": "1",
   "name": "Aphex Twin",
-  "description": "Richard David James, conocido como Aphex Twin, es un productor y DJ irlandés-británico considerado una figura clave de la música electrónica contemporánea. Fundó Rephlex Records y es uno de los artistas más influyentes del IDM.",
-  "banner": "ApiGenerica/data/resources/aphx.png",
+  "description": "Richard David James, conocido como Aphex Twin, es un productor y DJ irlandés-británico considerado una figura clave de la música electrónica contemporánea. Fundó Rephlex Records y es uno de los artistas más influyentes del IDM. El primer disco de James fue el EP Analogue Bubblebath, lanzado bajo el sello Mighty Force Records en 1991. Apareció por primera vez bajo el seudónimo de Aphex Twin, posteriormente cambiado a AFX. La canción En Trance to Exit fue realizada en colaboración con Tom Middleton, también conocido como Schizophrenia.[9]​ El EP entró en laplaylist de Kiss FM, una influyente emisora de radio londinense, lo que contribuyó a que el disco tuviera cierto éxito. En 1991, James y Wilson-Claridge fundaron Rephlex Records para promover «la innovación en la dinámica del acid; un género del house amado y poco entendido, olvidado por algunos y nuevo para otros, especialmente en Gran Bretaña. Entre 1991 y 1993, James publicó dos EP titulados Analogue Bubblebath, uno sin nombre de artista y el otro bajo el seudónimo de AFX. Luego, un EP bajo el nombre de Bradley Strider, Bradley's Beat. James se mudó a Londres para hacer un curso de electrónica en la Universidad Kingston, pero en la misma época confesó al periodista David Toop que estaba dejando sus estudios en electrónica para dedicarse a formar una carrera en el techno. Tras dejar el curso, James permaneció en Londres y publicó varios álbumes y EP en Warp Records y otros sellos bajo diferentes alias, como AFX, Polygon Window y Power-Pill. Varios temas de James (publicados bajo los alias Blue Calx, The Dice Man y otros) aparecieron en diferentes recopilatorios. Una leyenda local afirmaba en la época que James vivía en la rotonda de Elephant and Castle durante sus primeros años en la capital. En realidad, Richard vivía en un banco abandonado cercano»",
+  "banner": "aphx",
   "albumImages": [
-    "data/resources/aphx1.jpg",
-    "data/resources/aphx2.jpg",
-    "data/resources/aphx3.jpg",
-    "data/resources/aphx4.jpg",
-    "data/resources/aphx6.jpg",
-    "data/resources/aphx7.jpg",
-    "data/resources/aphx8.jpg"
+    "aphx1",
+    "aphx2",
+    "aphx3",
+    "aphx4",
+    "aphx6",
+    "aphx7",
+    "aphx8"
   ],
-  "style": "idm",
-  "recordLabel": "Warp Records",
-  "components": [
-    "Richard D. James"
-  ],
-  "discography": [
-    "Selected Ambient Works",
-    "Come to daddy",
-    "Drukqs",
-    "Hangable Auto Bulb",
-    "...i care because you do"
-  ],
-  
+  "style": "estilo: idm",
+  "recordLabel": "discográfica: Warp Records",
+  "components": "componentes: Richard D. James",
   "albumLinks": [
     "https://www.youtube.com/watch?v=sWcLccMuCA8&list=PLmGuMvhZ3-aPMfmoKpQ6WE3bSTkBFuaSl",
     "https://www.youtube.com/playlist?list=OLAK5uy_kZb_rG2RQfOcyfRPpp3ZTThnCRHDzHQO0",
     "https://www.youtube.com/playlist?list=OLAK5uy_kqtENKafwOg96cqWcB0BVuFCf2iTroYqk",
     "https://www.youtube.com/watch?v=CWwgWWfb2u4&list=PLk5ImplHgDw0s4mwh1D9r_Mo7sMZIdyEn",
     "https://www.youtube.com/playlist?list=OLAK5uy_lkdpFMWST_gPGQ9hKW6Pvum5ybfLhOGjs"
-     ],
-
-  "headerLink":"https://aphextwin.warp.net/"
+  ],
+  "headerLink": "https://aphextwin.warp.net/"
 }

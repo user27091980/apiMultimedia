@@ -1,6 +1,5 @@
 {
-  "id": "0",
+  "name":"Paco",
   "email": "aaaa@gmail.com",
-  "user": "user1",
-  "password": "1234"
+  "pass": "1234"
 }

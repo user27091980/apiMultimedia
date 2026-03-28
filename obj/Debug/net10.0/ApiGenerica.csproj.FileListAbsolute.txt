@@ -156,13 +156,7 @@
 /Users/anders/StudioProjects/Api/bin/Debug/net10.0/data/main/main3.json
 /Users/anders/StudioProjects/Api/bin/Debug/net10.0/data/main/main4.json
 /Users/anders/StudioProjects/Api/bin/Debug/net10.0/data/user/user0.json
-/Users/anders/StudioProjects/Api/bin/Debug/net10.0/data/user/user1.json
-/Users/anders/StudioProjects/Api/bin/Debug/net10.0/data/user/user2.json
-/Users/anders/StudioProjects/Api/bin/Debug/net10.0/data/user/user3.json
 /Users/anders/StudioProjects/Api/bin/Debug/net10.0/data/userInfo/userInfo0.json
-/Users/anders/StudioProjects/Api/bin/Debug/net10.0/data/userInfo/userInfo1.json
-/Users/anders/StudioProjects/Api/bin/Debug/net10.0/data/userInfo/userInfo2.json
-/Users/anders/StudioProjects/Api/bin/Debug/net10.0/data/userInfo/userInfo3.json
 /Users/anders/StudioProjects/Api/bin/Debug/net10.0/ApiGenerica
 /Users/anders/StudioProjects/Api/bin/Debug/net10.0/ApiGenerica.deps.json
 /Users/anders/StudioProjects/Api/bin/Debug/net10.0/ApiGenerica.runtimeconfig.json

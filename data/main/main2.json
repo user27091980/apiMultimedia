@@ -1,4 +1,5 @@
-{"id": "2",
+{
+  "id": "2",
   "bandName": "NIN",
-  "imageBand": "data/resources/nin1.jpg"
+  "imageBand": "nin1"
 }

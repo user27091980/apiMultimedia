@@ -1,8 +1,5 @@
 {
-    
     "id": "0",
     "bandName": "Tool",
-    "imageBand": "data/resources/tool1.jpg"
-
-
+    "imageBand": "tool1"
 }

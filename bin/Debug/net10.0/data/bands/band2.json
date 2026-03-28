@@ -1,34 +1,24 @@
 {
   "id": "2",
   "name": "NIN",
-  "description": "Nine Inch Nails (NIN) es una banda de rock industrial formada en 1988 por Trent Reznor. Posteriormente se unió Atticus Ross como miembro oficial. Han ganado múltiples premios Grammy y Óscar por sus trabajos musicales.",
-  "banner": "ApiGenerica/data/resources/nin.jpg",
+  "description": "Nine Inch Nails (NIN) es una banda de rock industrial formada en 1988 por Trent Reznor. Posteriormente se unió Atticus Ross como miembro oficial. Nine Inch Nails ha vendido más de 20 millones de discos y ha sido nominada a 13 premios Grammy, ganando por las canciones «Wish» en 1992 y «Happiness in Slavery» en 1996. La revista Time nombró a Reznor una de sus personas más influyentes en 1997, mientras que la revista Spin lo ha descrito como «el artista más vital en la música». En 2004, la revista Rolling Stone colocó a Nine Inch Nails en el puesto n.° 94 de su lista de los 100 mejores artistas de todos los tiempos. Nine Inch Nails fue incluido en el Salón de la Fama del Rock and Roll en 2020, después de haber sido nominado en 2014 —el primer año de elegibilidad de la banda— y nuevamente en 2015. The Downward Spiral, está clasificado entre los álbumes más importantes de la década de 1990. En 2005, Spin lo clasificó en el puesto 25 entre los «100 mejores álbumes, 1985-2005». En 2003, Rolling Stone lo clasificó en el puesto 200 entre «Los 500 mejores álbumes de todos los tiempos». Blender lo nombró el 80.º mejor álbum estadounidense. Ocupó el puesto n.º 488 en el libro The Top 500 Heavy Metal Albums of All Time de Martin Popoff. En 2001, Q nombró a The Downward Spiral como uno de los 50 álbumes más pesados de todos los tiempos;en 2010, ocupó el puesto número 102 en su lista de los 250 mejores álbumes de la vida de Q (1986-2011) ",
+  "banner": "nin",
   "albumImages": [
-    "data/resources/nin2.jpeg",
-    "data/resources/nin3.jpeg",
-    "data/resources/nin4.jpeg",
-    "data/resources/nin5.jpeg",
-    "data/resources/nin6.jpeg"
+    "nin2",
+    "nin3",
+    "nin4",
+    "nin5",
+    "nin6"
   ],
-  "style": "industrial, alternative",
-  "recordLabel": "nothing records, null corp",
-  "components": [
-    "Trent Reznor"
-  ],
-  "discography": [
-    "pretty hate machine",
-    "broken",
-    "the downward spiral",
-    "the fragile",
-    "with teeth"
-  ],
-  
+  "style": "estilo: industrial, alternative",
+  "recordLabel": "discográfica: nothing records, null corp",
+  "components": "componentes: Trent Reznor",
   "albumLinks": [
     "https://www.youtube.com/playlist?list=OLAK5uy_kb5JAPIaEHswetSZRxEguGMBMXUlMwXC4",
     "https://www.youtube.com/playlist?list=OLAK5uy_ntyTKmPtSuVGCKd7FPfc7ep68vIobe9VE",
     "https://www.youtube.com/playlist?list=OLAK5uy_kxE6rMX-COuLZaPTSRr2Rqr-UOkPAEmbs",
     "https://www.youtube.com/watch?v=SWCYAS_p8zU&list=PLnif9Rfb5Adl4SmrXY_L4GshBSYCecEX3",
     "https://www.youtube.com/playlist?list=OLAK5uy_mNlb0ntqQSw8iFKOBO1bDlGxlRKsW_MAA"
-   ],
-   "headerLink":"https://www.nin.com/"
+  ],
+  "headerLink": "https://www.nin.com/"
 }
